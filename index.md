@@ -1,4 +1,4 @@
-# Privacy Policy — SheruApps PDF Utilities
+# Privacy Policy - SheruApps PDF Utilities
 
 _Last updated: 2026-04-28_
 
